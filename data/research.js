@@ -1973,7 +1973,7 @@ window.BENTO_RESEARCH = {
     "label": "t1 生成器端到端（本地 Chromium）",
     "value": "19/19",
     "file": "trials/t1_result.json",
-    "at": "2026/12/17 23:29:10（上海时间）"
+    "at": "2026/12/17 23:31:34（上海时间）"
    },
    {
     "label": "t1 导出文件 Pillow 核对（本地）",
@@ -1985,7 +1985,7 @@ window.BENTO_RESEARCH = {
     "label": "t1 生成器端到端（线上 GitHub Pages）",
     "value": "19/19",
     "file": "trials/t1_live_result.json",
-    "at": "2026/12/17 11:19:34（上海时间）"
+    "at": "2026/12/17 23:33:06（上海时间）"
    },
    {
     "label": "t1 导出文件 Pillow 核对（线上）",
@@ -2003,13 +2003,13 @@ window.BENTO_RESEARCH = {
     "label": "t5 页面检查（本地）",
     "value": "69/69",
     "file": "trials/t5_result.json",
-    "at": "2026/12/17 23:30:20（上海时间）"
+    "at": "2026/12/17 23:31:39（上海时间）"
    },
    {
     "label": "t5 页面检查（线上 GitHub Pages）",
-    "value": "15/15",
+    "value": "69/69",
     "file": "trials/t5_live_result.json",
-    "at": "2026/12/17 11:30:05（上海时间）"
+    "at": "2026/12/17 23:33:15（上海时间）"
    }
   ]
  }

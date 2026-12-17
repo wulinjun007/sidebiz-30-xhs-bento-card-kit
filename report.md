@@ -272,30 +272,21 @@
 | R3 | 2026-12-17 10:38 | 对比表里单独一个「合」字掉到第二行 | 「要看屏，不适合」折行后第二行只剩一个字，一眼就像机器排版 | 折行函数加孤字处理：末行只剩 1 个字时，从上一行挪一个字下来 | 重跑后变成「要看屏，不 / 适合」 |
 | R4 | 2026-12-17 10:40 | 流程图和步骤卡字太小，卡片中间留大片空白 | 流程卡节点框只占宽度的 80%，左边 70px 留给编号，文字被迫折行，字号一路缩到 36px 左右；在手机上看偏小 | 节点框改为几乎满宽，编号宽度随字号变化；四种模板的字号上限分别提高到 64 / 48 / 56 / 62 | 流程卡 5 个节点字号明显变大，仍无溢出警告（t1：整套示例警告数 0） |
 | R5 | 2026-12-17 11:16 | 嵌入页里看不到「批量导出 ZIP」按钮 | 看 t5 截图：首页嵌入的生成器高 880px，左栏的导出按钮排在文本框、语法说明、署名之后，要在小框里再滚一次才看得到；最关键的动作藏得最深。同一张截图里还发现插图说明把「AI 生成」写了两遍（角标和文字各一次） | 导出按钮和格式提示挪到文本框正下方，文本框改为 12 行，嵌入框加高到 1060px；插图说明只保留一个「AI 生成」角标 | 重跑 t5：axe 0 违规、390px 不溢出；新截图里导出按钮在嵌入框首屏可见 |
+| R6 | 2026-12-17 23:10 | 首页像内部调研长文：生成器埋在 iframe 里，AI 插图抢戏，文字墙难扫读 | 重看首屏与手机截图：Hero 是文字加 AI 插图，示例卡在页面深处；研究内容是连续宽表，390px 下多处横向溢出；动效没有统一纪律 | 重构为产品页：Hero 直接展示 5 张真实渲染卡，加入模板切换、快速试排、设计系统、项目雷达与 7 天验证；长文拆到 research.html，宽表改成气泡图、时间线与卡片；移除 AI 插图与旧嵌入脚本；新增 references.html 记录 50 个 GitHub 参考 | t1 19/19；t5 69/69：4 页在 1280px 与 390px 下 axe 0 违规、无横向溢出、无脚本错误、对外请求 0、生成器导出与交互通过 |
 
 ## 10 验证
 
 | 检查 | 结果 | 记录 |
 |---|---|---|
 | t1 生成器端到端（本地 Chromium） | 19/19 | trials/t1_result.json |
+| t1 导出文件用 Pillow 打开核对（本地） | 通过：7 个 PNG + ZIP 内 5 张，全部 1080×1440；ZIP 附 1 份原稿 | trials/t1_verify_result.json |
 | t1 生成器端到端（线上 GitHub Pages） | 19/19 | trials/t1_live_result.json |
-| t1 线上导出文件用 Pillow 打开核对 | 通过：ZIP 内 5 张全部 1080×1440；ZIP 附 1 份原稿 | trials/t1_live_verify_result.json |
-| t1 导出文件用 Pillow 打开核对 | 通过：7 个 PNG + ZIP 内 5 张，全部 1080×1440；ZIP 附 1 份原稿 | trials/t1_verify_result.json |
+| t1 导出文件用 Pillow 打开核对（线上） | 通过：ZIP 内 5 张全部 1080×1440；ZIP 附 1 份原稿 | trials/t1_live_verify_result.json |
 | t3 Top 3 仓库实测 | XHS-TextCard 实测通过 / html-to-image 实测通过 / write-then-publish 实测受限 | trials/t3_result.json |
-| t5 页面检查（本地） | 15/15 | trials/t5_result.json |
-| 　axe（WCAG 2.1 AA）index.html 无违规 | 通过：0 项违规，27 条规则通过 |  |
-| 　axe（WCAG 2.1 AA）app.html 无违规 | 通过：0 项违规，22 条规则通过 |  |
-| 　390px：index.html 页面无横向溢出 | 通过：scrollWidth 390 / 视口 390 |  |
-| 　390px：app.html 页面无横向溢出 | 通过：scrollWidth 390 / 视口 390 |  |
-| 　页面脚本错误为 0（390px） | 通过 |  |
-| 　对外请求为 0（390px） | 通过 |  |
-| t5 页面检查（线上 GitHub Pages） | 15/15 | trials/t5_live_result.json |
-| 　axe（WCAG 2.1 AA）index.html 无违规 | 通过：0 项违规，27 条规则通过 |  |
-| 　axe（WCAG 2.1 AA）app.html 无违规 | 通过：0 项违规，22 条规则通过 |  |
-| 　390px：index.html 页面无横向溢出 | 通过：scrollWidth 390 / 视口 390 |  |
-| 　390px：app.html 页面无横向溢出 | 通过：scrollWidth 390 / 视口 390 |  |
-| 　页面脚本错误为 0（390px） | 通过 |  |
-| 　对外请求为 0（390px） | 通过 |  |
+| t5 页面 / 交互 / 无障碍（本地，4 页 × 1280 / 390） | 69/69：axe WCAG 2.1 AA 0 违规；390px 无横向溢出；脚本错误 0；对外请求 0；Lightbox / Tab 键盘 / 快速试排 / 筛选搜索 / 减弱动态通过 | trials/t5_result.json |
+| t5 页面 / 交互 / 无障碍（线上 GitHub Pages） | 69/69：项目同上 | trials/t5_live_result.json |
+
+说明：t5 现在覆盖 index.html、app.html、research.html、references.html 四页，在 1280px 与 390px 下分别运行 axe（WCAG 2.1 AA），并验证 Lightbox、模板 Tab 键盘切换、快速试排重排与 ZIP 导出、项目 / 风险 / 参考筛选与搜索、移动端菜单与 prefers-reduced-motion。价值和效果的验证还没有：没有发布、没有成交，所有价格和阈值都是建议值。浏览器只测了 Chromium；卡片中文字体取决于你电脑上装的字体。
 
 ## 需要你本人确认
 

@@ -97,7 +97,7 @@ BASE=http://127.0.0.1:8730/ node trials/t5_page.mjs
 
 - `t1_result.json`：**19 / 19**；PNG 与 ZIP 内 5 张全部 `1080×1440`，ZIP 附 `00-原稿.txt`。
 - `t5_result.json`：**69 / 69**：`index.html` / `app.html` / `research.html` / `references.html` 在 1280px 与 390px 下 axe（WCAG 2.1 AA）**0 违规**、无横向溢出、无脚本错误、对外请求 **0**；覆盖 Lightbox、模板 Tab 键盘切换、快速试排重排与 ZIP 导出、项目/风险/参考筛选与搜索、移动端菜单、`prefers-reduced-motion`。
-- 线上结果见 `trials/t1_live_result.json`、`trials/t5_live_result.json`（部署后写回）。
+- 线上结果（GitHub Pages，2026-12-17 复测）：`t1_live_result.json` **19 / 19**、`t5_live_result.json` **69 / 69**；Pillow 核对 `t1_live_verify_result.json` 通过。
 
 ## 边界与声明
 
