@@ -1,0 +1,109 @@
+{
+ "files": [
+  {
+   "name": "card-1.png",
+   "size": [
+    1080,
+    1440
+   ],
+   "mode": "RGBA",
+   "bytes": 190933
+  },
+  {
+   "name": "card-2.png",
+   "size": [
+    1080,
+    1440
+   ],
+   "mode": "RGBA",
+   "bytes": 202446
+  },
+  {
+   "name": "card-3.png",
+   "size": [
+    1080,
+    1440
+   ],
+   "mode": "RGBA",
+   "bytes": 247210
+  },
+  {
+   "name": "card-4.png",
+   "size": [
+    1080,
+    1440
+   ],
+   "mode": "RGBA",
+   "bytes": 218949
+  },
+  {
+   "name": "card-5.png",
+   "size": [
+    1080,
+    1440
+   ],
+   "mode": "RGBA",
+   "bytes": 220843
+  },
+  {
+   "name": "edge-overflow.png",
+   "size": [
+    1080,
+    1440
+   ],
+   "mode": "RGBA",
+   "bytes": 320879
+  },
+  {
+   "name": "single.png",
+   "size": [
+    1080,
+    1440
+   ],
+   "mode": "RGBA",
+   "bytes": 247210
+  }
+ ],
+ "zip": [
+  {
+   "name": "01-步骤-一张卡讲清楚：交互稿交付3步.png",
+   "size": [
+    1080,
+    1440
+   ]
+  },
+  {
+   "name": "02-流程图-语音指令听错了，系统怎么兜底.png",
+   "size": [
+    1080,
+    1440
+   ]
+  },
+  {
+   "name": "03-对比表-触控屏和实体按键，各放什么功能.png",
+   "size": [
+    1080,
+    1440
+   ]
+  },
+  {
+   "name": "04-清单-HMI作品集发出去之前，自查6项.png",
+   "size": [
+    1080,
+    1440
+   ]
+  },
+  {
+   "name": "05-步骤-游戏交互转HMI：4周准备法.png",
+   "size": [
+    1080,
+    1440
+   ]
+  }
+ ],
+ "zip_test": null,
+ "source_txt": [
+  "00-原稿.txt"
+ ],
+ "pass": true
+}

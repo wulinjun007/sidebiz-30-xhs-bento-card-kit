@@ -16,6 +16,7 @@ META = {r["name"]: r for r in RAW["repos"]}
 def J(p):
     f = ROOT / p
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+T1L, T1LV = J("trials/t1_live_result.json"), J("trials/t1_live_verify_result.json")
 T1, T1V, T3, T5, T5L = J("trials/t1_result.json"), J("trials/t1_verify_result.json"), J("trials/t3_result.json"), J("trials/t5_result.json"), J("trials/t5_live_result.json")
 
 rows = []
@@ -186,6 +187,8 @@ H.append(sec("rounds", "09", "5 轮去 AI 味", "每轮只改一个看得见的�
 
 vb = []
 if T1: vb.append(("t1 生成器端到端（本地 Chromium）", f'{T1["pass"]}/{T1["total"]}', "trials/t1_result.json"))
+if T1L: vb.append(("t1 生成器端到端（线上 GitHub Pages）", f'{T1L["pass"]}/{T1L["total"]}', "trials/t1_live_result.json"))
+if T1LV: vb.append(("t1 线上导出文件用 Pillow 打开核对", ("通过" if T1LV["pass"] else "未通过") + f'：ZIP 内 {len(T1LV["zip"])} 张全部 1080×1440；ZIP 附 {len(T1LV.get("source_txt", []))} 份原稿', "trials/t1_live_verify_result.json"))
 if T1V: vb.append(("t1 导出文件用 Pillow 打开核对", ("通过" if T1V["pass"] else "未通过") + f'：{len(T1V["files"])} 个 PNG + ZIP 内 {len(T1V["zip"])} 张，全部 1080×1440；ZIP 附 {len(T1V.get("source_txt", []))} 份原稿', "trials/t1_verify_result.json"))
 if T3: vb.append(("t3 Top 3 仓库实测", " / ".join(f'{k.split("/")[1]} {v.get("status")}' for k, v in T3R.items()), "trials/t3_result.json"))
 for lab, T in (("本地", T5), ("线上 GitHub Pages", T5L)):

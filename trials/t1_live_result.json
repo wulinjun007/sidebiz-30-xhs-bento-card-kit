@@ -1,0 +1,94 @@
+{
+ "at": "2026/12/17 11:19:34（上海时间）",
+ "base": "https://wulinjun007.github.io/sidebiz-30-xhs-bento-card-kit/",
+ "checks": [
+  {
+   "name": "整套示例渲染 5 张",
+   "pass": true
+  },
+  {
+   "name": "示例「flow」渲染 1 张",
+   "pass": true
+  },
+  {
+   "name": "示例「compare」渲染 1 张",
+   "pass": true
+  },
+  {
+   "name": "示例「check」渲染 1 张",
+   "pass": true
+  },
+  {
+   "name": "示例「steps」渲染 1 张",
+   "pass": true
+  },
+  {
+   "name": "示例「deck」渲染 5 张",
+   "pass": true
+  },
+  {
+   "name": "画布尺寸全部 1080x1440",
+   "pass": true,
+   "detail": "1080x1440,1080x1440,1080x1440,1080x1440,1080x1440"
+  },
+  {
+   "name": "整套示例无排版警告",
+   "pass": true,
+   "detail": "警告数 0"
+  },
+  {
+   "name": "逐张 PNG 落盘 5 个",
+   "pass": true
+  },
+  {
+   "name": "点「批量导出 ZIP」得到下载文件",
+   "pass": true,
+   "detail": "干货卡-20261217-1119.zip 1082926 B"
+  },
+  {
+   "name": "点「导出选中的一张」得到第 3 张",
+   "pass": true,
+   "detail": "03-对比表-触控屏和实体按键，各放什么功能.png"
+  },
+  {
+   "name": "导入原稿后恢复 5 张并带上修改",
+   "pass": true,
+   "detail": "已导入原稿：原稿-导入测试.txt，共 5 张"
+  },
+  {
+   "name": "错误类型给出提示",
+   "pass": true,
+   "detail": "第 2 张：第一行要写「#流程图 标题」「#对比表」「#清单」或「#步骤」 / 第 2 张「空的」没有内容行"
+  },
+  {
+   "name": "空卡给出提示",
+   "pass": true
+  },
+  {
+   "name": "超量条目给出警告",
+   "pass": true,
+   "detail": "清单超过 9 条（建议值），小屏上会显得挤 / 清单放不下，建议每条压到一行，或拆成两张 / 对比表最多 3 列，多出的列已忽略"
+  },
+  {
+   "name": "4 列对比表提示只取 3 列",
+   "pass": true
+  },
+  {
+   "name": "边界输入仍渲染其余卡片且无脚本错误",
+   "pass": true,
+   "detail": "卡片 4，脚本错误 0"
+  },
+  {
+   "name": "刷新后保留输入（localStorage）",
+   "pass": true
+  },
+  {
+   "name": "对外请求 0 个",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "errors": [],
+ "pass": 19,
+ "total": 19
+}

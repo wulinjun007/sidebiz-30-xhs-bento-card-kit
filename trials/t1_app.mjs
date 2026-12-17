@@ -37,4 +37,4 @@ await p.reload(); ok("刷新后保留输入（localStorage）", (await p.inputVa
 await p.evaluate(() => localStorage.clear());
 ok("对外请求 0 个", reqs.size === 0, [...reqs].join(","));
 R.errors = errs; R.pass = R.checks.filter(c => c.pass).length; R.total = R.checks.length;
-fs.writeFileSync(new URL("./t1_result.json", import.meta.url), JSON.stringify(R, null, 1)); console.log(R.pass + "/" + R.total); await b.close();
+fs.writeFileSync(new URL("./" + (process.env.OUT || "t1_result.json"), import.meta.url), JSON.stringify(R, null, 1)); console.log(R.pass + "/" + R.total); await b.close();

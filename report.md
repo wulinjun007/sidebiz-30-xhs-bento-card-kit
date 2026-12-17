@@ -276,9 +276,18 @@
 | 检查 | 结果 | 记录 |
 |---|---|---|
 | t1 生成器端到端（本地 Chromium） | 19/19 | trials/t1_result.json |
+| t1 生成器端到端（线上 GitHub Pages） | 19/19 | trials/t1_live_result.json |
+| t1 线上导出文件用 Pillow 打开核对 | 通过：ZIP 内 5 张全部 1080×1440；ZIP 附 1 份原稿 | trials/t1_live_verify_result.json |
 | t1 导出文件用 Pillow 打开核对 | 通过：7 个 PNG + ZIP 内 5 张，全部 1080×1440；ZIP 附 1 份原稿 | trials/t1_verify_result.json |
 | t3 Top 3 仓库实测 | XHS-TextCard 实测通过 / html-to-image 实测通过 / write-then-publish 实测受限 | trials/t3_result.json |
 | t5 页面检查（本地） | 15/15 | trials/t5_result.json |
+| 　axe（WCAG 2.1 AA）index.html 无违规 | 通过：0 项违规，27 条规则通过 |  |
+| 　axe（WCAG 2.1 AA）app.html 无违规 | 通过：0 项违规，22 条规则通过 |  |
+| 　390px：index.html 页面无横向溢出 | 通过：scrollWidth 390 / 视口 390 |  |
+| 　390px：app.html 页面无横向溢出 | 通过：scrollWidth 390 / 视口 390 |  |
+| 　页面脚本错误为 0（390px） | 通过 |  |
+| 　对外请求为 0（390px） | 通过 |  |
+| t5 页面检查（线上 GitHub Pages） | 15/15 | trials/t5_live_result.json |
 | 　axe（WCAG 2.1 AA）index.html 无违规 | 通过：0 项违规，27 条规则通过 |  |
 | 　axe（WCAG 2.1 AA）app.html 无违规 | 通过：0 项违规，22 条规则通过 |  |
 | 　390px：index.html 页面无横向溢出 | 通过：scrollWidth 390 / 视口 390 |  |
