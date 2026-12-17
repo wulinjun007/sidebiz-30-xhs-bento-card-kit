@@ -1,0 +1,65 @@
+[
+ {
+  "name": "Apple Slides",
+  "url": "https://appleslides.com/",
+  "tag": "视觉画廊 · 核心参考",
+  "accent": "gallery",
+  "use": "暗色背景、左侧年代导航、顶部图标分段、缩略图便当格。本站的 Hero 画廊与模板选择器直接参考了这种「让作品自己说话」的结构，不使用任何 Apple 标识或素材。"
+ },
+ {
+  "name": "Apple Human Interface Guidelines",
+  "url": "https://developer.apple.com/design/human-interface-guidelines/",
+  "tag": "设计原则",
+  "accent": "ink",
+  "use": "清晰、克制、层次：内容优先，控件退后；用字号、留白和对比建立层级，动效只帮助理解状态变化。"
+ },
+ {
+  "name": "Linear",
+  "url": "https://linear.app/",
+  "tag": "暗色界面 · 排版",
+  "accent": "dark",
+  "use": "精密暗色表面、克制的分割线与紧凑元信息。本站导航的玻璃质感、Hero 网格底纹与等宽数据标注参考了这种密度。"
+ },
+ {
+  "name": "Vercel",
+  "url": "https://vercel.com/",
+  "tag": "黑白对比",
+  "accent": "mono",
+  "use": "黑 / 白高对比、清晰的产品边界、等宽字体承担技术元信息。本站把彩色收敛到卡片本身和少量珊瑚红强调。"
+ },
+ {
+  "name": "Framer",
+  "url": "https://www.framer.com/",
+  "tag": "动效叙事",
+  "accent": "motion",
+  "use": "动效服务叙事；本站只取「进入一次、轻微位移、可中断」的用法，不做持续漂浮、发光边框或整页飞入。"
+ },
+ {
+  "name": "Raycast",
+  "url": "https://www.raycast.com/",
+  "tag": "玻璃表面",
+  "accent": "glow",
+  "use": "暗色半透明表面与聚焦态；用于导航滚动后的毛玻璃状态和 Lightbox 背景遮罩。"
+ },
+ {
+  "name": "Stripe",
+  "url": "https://stripe.com/",
+  "tag": "信息密集 · 可扫读",
+  "accent": "stripe",
+  "use": "复杂信息也能扫读：一个区块只讲一个结论，用大数字和短标签承接细节。研究档案页据此把长表格改成数据卡片和图。"
+ },
+ {
+  "name": "Bento.me",
+  "url": "https://bento.me/",
+  "tag": "便当格布局",
+  "accent": "bento",
+  "use": "一格一件事、尺寸即优先级。本站的功能区与研究概览按 12 列便当格排布，主次由占位而不是装饰决定。"
+ },
+ {
+  "name": "Figma",
+  "url": "https://www.figma.com/",
+  "tag": "工作台结构",
+  "accent": "figma",
+  "use": "左输入、右画布、选中态明确。生成器与首页快速试排都采用这一工作台心智，减少学习成本。"
+ }
+]

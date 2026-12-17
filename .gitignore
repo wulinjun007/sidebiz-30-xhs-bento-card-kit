@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+trials/node_modules/
+trials/out/
+screenshots/
+.work/

@@ -192,7 +192,9 @@
 ## 05 网站与工具
 
 - app.html + app.js + lib/card-core.js：零依赖生成器，4 种模板，1080×1440，PNG / ZIP（附原稿 00-原稿.txt，可导回）
-- 插图 3 张为 AI 生成（media/*-ai.jpg，页面内嵌压缩版 assets/img-data.js）
+- 首页、模板、快速试排与生成器全部使用真实 Canvas 渲染；旧版 AI 插图与嵌入脚本已移除
+- 新增 research.html（可视化研究档案）与 references.html（50 个 GitHub 参考 + 9 个全球参考 + 动效纪律）
+- 网页样式拆为 tokens.css / styles.css / pages.css / app.css；数据由 tools/build_data.py 合并到 data/research.js
 - Pages 只从 gh-pages 分支发布
 
 ## 06 100 倍放大（只分析，不改代码）

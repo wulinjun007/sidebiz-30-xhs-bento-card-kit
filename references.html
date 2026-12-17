@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>设计参考库｜50 个 GitHub 规范 / 组件 / 动效项目与 9 个全球参考</title>
+  <meta name="description" content="便当格的设计参考库：50 个 GitHub 设计系统、无障碍组件、动效与卡片出图项目，9 个全球产品参考，以及我们借了什么、没借什么。">
+  <meta name="theme-color" content="#070708">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231d1a16'/%3E%3Crect x='4' y='4' width='7' height='9' rx='2' fill='%23efe6d6'/%3E%3Crect x='13' y='4' width='7' height='5' rx='2' fill='%23d9472b'/%3E%3Crect x='4' y='15' width='7' height='5' rx='2' fill='%236f8f45'/%3E%3Crect x='13' y='11' width='7' height='9' rx='2' fill='%238f8a80'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="便当格首页">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9" height="11" rx="2.6" fill="#f5f5f7"/><rect x="13" y="2" width="9" height="6" rx="2.6" fill="#ff7659"/><rect x="2" y="15" width="9" height="7" rx="2.6" fill="#a9c77b"/><rect x="13" y="10" width="9" height="12" rx="2.6" fill="#f5f5f7" opacity=".55"/></svg>
+        <span>便当格</span><small>BENTO CARDS</small>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="index.html#templates">模板</a></li>
+          <li><a href="index.html#studio">试排</a></li>
+          <li><a href="index.html#system">设计系统</a></li>
+          <li><a href="index.html#radar">项目雷达</a></li>
+          <li><a href="research.html">研究档案</a></li>
+          <li><a href="references.html" aria-current="page">50 个参考</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-light btn-sm" href="app.html">打开生成器</a>
+        <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="index.html#templates">模板 <span aria-hidden="true">→</span></a></li>
+      <li><a href="index.html#studio">试排 <span aria-hidden="true">→</span></a></li>
+      <li><a href="research.html">研究档案 <span aria-hidden="true">→</span></a></li>
+      <li><a href="#github50">50 个 GitHub 参考 <span aria-hidden="true">→</span></a></li>
+      <li><a href="app.html">便当格工作台 <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <a class="btn btn-light" href="app.html">打开生成器</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero theme-dark">
+      <div class="wrap">
+        <p class="eyebrow">设计参考库 · 2026-12-17 核验</p>
+        <h1 class="h1 page-title">50 个 GitHub 参考，<br><span class="title-accent">只借对的。</span></h1>
+        <p class="page-lead">从设计系统、无障碍组件、动效纪律到卡片出图，按领域精选 50 个仓库，另附 9 个全球产品参考。每个都写清「我们借了什么」，stars 与许可为核验时快照。</p>
+        <div class="page-stats" aria-label="参考库概览">
+          <div class="page-stat"><b>50</b><span>个 GitHub 仓库，分 4 个领域精选</span></div>
+          <div class="page-stat"><b>9</b><span>个全球产品与规范参考</span></div>
+          <div class="page-stat go"><b>0</b><span>个运行时第三方依赖：原生 HTML / CSS / JS</span></div>
+          <div class="page-stat hot"><b>4</b><span>类参考：设计系统 / 组件 / 动效 / 卡片出图</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="toc-bar">
+      <nav class="toc-inner" aria-label="本页目录">
+        <a href="#borrow"><span class="mono">01</span>借什么，没借什么</a>
+        <a href="#motion"><span class="mono">02</span>动效处理细节</a>
+        <a href="#global"><span class="mono">03</span>全球参考</a>
+        <a href="#github50"><span class="mono">04</span>GitHub 50</a>
+      </nav>
+    </div>
+
+    <!-- 01 借什么 -->
+    <section class="p-section theme-white" id="borrow" aria-labelledby="h-borrow">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">01 / 取舍</p>
+          <h2 class="h2" id="h-borrow">借规则，<br>不借「看起来像」。</h2>
+          <p class="lead">参考不是拼贴。下面 6 条是这次改版真正落地的设计决策，每条都注明来源，也写清我们刻意没有借的部分。</p>
+        </header>
+        <div class="borrow-grid" data-reveal>
+          <article class="borrow-card">
+            <span class="borrow-no">01 / 布局</span>
+            <h3>一格一件事，尺寸就是优先级</h3>
+            <p>Apple Slides 的缩略图画廊、Bento.me 的模块化主页都让作品先说话：Hero 五张卡用 2×2 主卡 + 四个 1×1 副卡，重点一眼可见。</p>
+            <div class="borrow-src"><a href="https://appleslides.com/" target="_blank" rel="noopener noreferrer">appleslides.com ↗</a><a href="https://bento.me/" target="_blank" rel="noopener noreferrer">bento.me ↗</a></div>
+            <p class="borrow-not"><b>没借：</b>Apple 标识、发布会图片、任何品牌素材；也不做「所有格子一样大」的等宽卡片墙。</p>
+          </article>
+          <article class="borrow-card">
+            <span class="borrow-no">02 / 状态</span>
+            <h3>先有状态，再谈过渡</h3>
+            <p>Tabs 先维护 <code>aria-selected</code> 与键盘方向键，分段滑块只跟随状态移动；Lightbox 用原生 <code>&lt;dialog&gt;</code>，Esc、遮罩点击与焦点回流都由语义打底。</p>
+            <div class="borrow-src"><a href="https://github.com/radix-ui/primitives" target="_blank" rel="noopener noreferrer">radix-ui/primitives ↗</a><a href="https://github.com/mui/base-ui" target="_blank" rel="noopener noreferrer">mui/base-ui ↗</a></div>
+            <p class="borrow-not"><b>没借：</b>不引入 React 运行时与任何无样式组件包；用原生语义复现同样的状态约束。</p>
+          </article>
+          <article class="borrow-card">
+            <span class="borrow-no">03 / 动效</span>
+            <h3>动效必须解释状态变化</h3>
+            <p>直接采用 Emil Kowalski 的纪律：只动 <code>transform</code> 与 <code>opacity</code>、UI 动效 &lt;300ms、入场 ease-out、不用 <code>scale(0)</code>、尊重 reduced-motion。</p>
+            <div class="borrow-src"><a href="https://github.com/emilkowalski/skills" target="_blank" rel="noopener noreferrer">emilkowalski/skills ↗</a><a href="https://github.com/motiondivision/motion" target="_blank" rel="noopener noreferrer">motiondivision/motion ↗</a></div>
+            <p class="borrow-not"><b>没借：</b>不加载 Motion / GSAP / Lottie；不做持续漂浮、发光边框、整页飞入与夸张弹跳。</p>
+          </article>
+          <article class="borrow-card">
+            <span class="borrow-no">04 / 视觉</span>
+            <h3>中性外壳，把颜色留给卡片</h3>
+            <p>站点 chrome 只用黑白灰（#070708 / #F5F5F7 / #FFFFFF），暖色与高识别度留给便当格卡片本身：燕麦、纸白、墨黑、番茄、抹茶。</p>
+            <div class="borrow-src"><a href="https://github.com/shadcn-ui/ui" target="_blank" rel="noopener noreferrer">shadcn-ui/ui ↗</a><a href="https://linear.app/" target="_blank" rel="noopener noreferrer">linear.app ↗</a></div>
+            <p class="borrow-not"><b>没借：</b>不往页面里加大面积渐变、玻璃拟态卡片堆叠或「AI 风」紫蓝光晕。</p>
+          </article>
+          <article class="borrow-card">
+            <span class="borrow-no">05 / 令牌</span>
+            <h3>把约束写进 CSS 变量</h3>
+            <p>颜色、圆角、阴影、缓动与时长全部集中到 <code>tokens.css</code>；卡片内部的字号与颜色留在 <code>card-core.js</code> 的绘制常量里，导出与网页预览共用一份规则。</p>
+            <div class="borrow-src"><a href="https://github.com/argyleink/open-props" target="_blank" rel="noopener noreferrer">argyleink/open-props ↗</a><a href="https://github.com/tailwindlabs/tailwindcss" target="_blank" rel="noopener noreferrer">tailwindlabs/tailwindcss ↗</a></div>
+            <p class="borrow-not"><b>没借：</b>不引入构建链和 Tailwind 运行时；页面是可离线打开的纯静态文件。</p>
+          </article>
+          <article class="borrow-card">
+            <span class="borrow-no">06 / 出图</span>
+            <h3>真实渲染，不用 AI 插图撑场</h3>
+            <p>页面上的每一张示例卡都由 <code>card-core.js</code> 现场绘制，研究数据用气泡图、条形图与卡片呈现；设计参考页的 stars 与许可来自 GitHub API 实时核验。</p>
+            <div class="borrow-src"><a href="https://github.com/vercel/satori" target="_blank" rel="noopener noreferrer">vercel/satori ↗</a><a href="https://github.com/geekfoxcharlie/XHS-TextCard" target="_blank" rel="noopener noreferrer">XHS-TextCard ↗</a><a href="https://github.com/bubkoo/html-to-image" target="_blank" rel="noopener noreferrer">html-to-image ↗</a></div>
+            <p class="borrow-not"><b>没借：</b>不复制 GPL / 非商业许可项目的代码；不搬用别人的模板外观与示例文字。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 动效 -->
+    <section class="p-section theme-light" id="motion" aria-labelledby="h-motion">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">02 / 动效处理细节</p>
+          <h2 class="h2" id="h-motion">少动，<br>但每一次都动对。</h2>
+          <p class="lead">这一页的动效不是装饰清单，而是 6 条可以逐项检查的约束。右侧代码就是站点里真实使用的令牌与进入/减弱动态策略。</p>
+        </header>
+        <div class="motion-grid" data-reveal>
+          <div class="motion-cards">
+            <article class="motion-card">
+              <h3><i></i>只动 GPU 属性</h3>
+              <p>只用 <code>transform</code> 与 <code>opacity</code>，跳过 layout 与 paint；宽度、高度、margin、top/left 不参与 UI 过渡，不用 <code>transition: all</code>。</p>
+            </article>
+            <article class="motion-card">
+              <h3><i></i>时长预算</h3>
+              <p>按钮 / 切换 <code>160–220ms</code>；弹层 <code>≤280ms</code>；入场显现 <code>700ms</code> 且只播一次；高频操作不加动画。退出可比进入快约 20%。</p>
+            </article>
+            <article class="motion-card">
+              <h3><i></i>缓动曲线</h3>
+              <p>入场用 <code>ease-out</code>（反应立刻、落地柔和）；屏幕内移动用 <code>ease-in-out</code>；不用 <code>ease-in</code>，不用裸 <code>ease</code> 做入场。</p>
+            </article>
+            <article class="motion-card">
+              <h3><i></i>不用 scale(0)</h3>
+              <p>出现从 <code>scale(.975) + opacity: 0</code> 开始；弹层从触发点展开（<code>transform-origin</code>），模态居中。现实里没有东西从 0 凭空出现。</p>
+            </article>
+            <article class="motion-card">
+              <h3><i></i>反馈可中断，hover 分设备</h3>
+              <p>按压 <code>scale(.97)</code> 160ms；悬停位移只放在 <code>(hover: hover) and (pointer: fine)</code>，触屏不触发假 hover；所有过渡可被下一次交互打断。</p>
+            </article>
+            <article class="motion-card">
+              <h3><i></i>减弱动态不是可选项</h3>
+              <p><code>prefers-reduced-motion: reduce</code> 时保留透明度淡入，移除位移、缩放与平滑滚动；滚动显现内容直接可见，功能不缺失。</p>
+            </article>
+          </div>
+          <div>
+            <div class="code-card">
+              <div class="code-bar"><i></i><i></i><i></i><span>tokens.css · 动效约束</span></div>
+<pre tabindex="0" aria-label="动效约束代码示例"><code><span class="c">/* 时长与曲线：UI 动效 &lt;300ms，入场 ease-out */</span>
+<span class="k">:root</span> {
+  <span class="k">--ease-out</span>: <span class="v">cubic-bezier(.23, 1, .32, 1)</span>;
+  <span class="k">--ease-in-out</span>: <span class="v">cubic-bezier(.77, 0, .175, 1)</span>;
+  <span class="k">--dur-press</span>: <span class="v">160ms</span>;
+  <span class="k">--dur-ui</span>: <span class="v">220ms</span>;
+  <span class="k">--dur-enter</span>: <span class="v">700ms</span>;
+}
+
+<span class="c">/* 按压反馈：只缩放，不改布局 */</span>
+<span class="k">.btn</span> {
+  <span class="k">transition</span>: <span class="v">transform 160ms var(--ease-out),
+              background-color 180ms var(--ease-standard)</span>;
+}
+<span class="k">.btn:active</span> { <span class="k">transform</span>: <span class="v">scale(.97)</span>; }
+
+<span class="c">/* 滚动显现：一次、位移 ≤24px、只动两个属性 */</span>
+<span class="k">.js [data-reveal]</span> {
+  <span class="k">opacity</span>: <span class="v">0</span>;
+  <span class="k">transform</span>: <span class="v">translateY(24px)</span>;
+  <span class="k">transition</span>: <span class="v">opacity 700ms var(--ease-out),
+              transform 700ms var(--ease-out)</span>;
+}
+<span class="k">.js [data-reveal].is-visible</span> {
+  <span class="k">opacity</span>: <span class="v">1</span>; <span class="k">transform</span>: <span class="v">translateY(0)</span>;
+}
+
+<span class="c">/* 减弱动态：保留淡入，移除位移与缩放 */</span>
+<span class="k">@media (prefers-reduced-motion: reduce)</span> {
+  <span class="k">.js [data-reveal]</span> {
+    <span class="k">opacity</span>: <span class="v">1</span> !important;
+    <span class="k">transform</span>: <span class="v">none</span> !important;
+    <span class="k">transition</span>: <span class="v">none</span> !important;
+  }
+  <span class="k">.btn:active</span> { <span class="k">transform</span>: <span class="v">none</span> !important; }
+}</code></pre>
+            </div>
+            <div class="demo-row">
+              <div class="motion-demo-wrap"><span class="motion-dot">hover</span></div>
+              <p>左侧方块在精确指针设备上悬停上移 4px；触屏不触发。<br>按钮按压缩放到 .97，松手立刻恢复。</p>
+              <button class="motion-demo" type="button">按住试试</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 全球参考 -->
+    <section class="p-section theme-dark" id="global" aria-labelledby="h-global">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">03 / 全球产品与规范参考</p>
+          <h2 class="h2" id="h-global">看的是结构，<br>不是皮相。</h2>
+          <p class="lead">9 个全球站点与规范，逐个打开看过再写「借了什么」。它们是方向与质感参考，不是被复制的模板。</p>
+        </header>
+        <div class="global-grid" id="global-grid" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- 04 GitHub 50 -->
+    <section class="p-section theme-light" id="github50" aria-labelledby="h-github50">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">04 / GitHub 50</p>
+          <h2 class="h2" id="h-github50">50 个仓库，<br>按领域精选。</h2>
+          <p class="lead">不是全站 star 排行榜，而是设计系统、组件与无障碍、动效交互、卡片出图四个领域里最值得看的项目。stars / forks / 许可 / 最近推送为 2026-12-17 的 GitHub API 快照；许可显示 NOASSERTION 的保持原样。</p>
+        </header>
+
+        <div class="stars-chart" data-reveal>
+          <div class="stars-chart-head">
+            <h3>50 个参考里，star 最高的 10 个</h3>
+            <p>热度不等于适配度：卡片出图类项目 star 少，却和本方向更近。</p>
+          </div>
+          <div class="stars-rows" id="ref-top"></div>
+        </div>
+
+        <div class="filter-bar" data-reveal>
+          <div class="filter-group" id="ref-filters" role="group" aria-label="按领域筛选参考">
+            <button class="filter-btn" type="button" data-rf="全部" aria-pressed="true">全部 50</button>
+            <button class="filter-btn" type="button" data-rf="设计系统" aria-pressed="false">设计系统 14</button>
+            <button class="filter-btn" type="button" data-rf="组件与无障碍" aria-pressed="false">组件与无障碍 12</button>
+            <button class="filter-btn" type="button" data-rf="动效与交互" aria-pressed="false">动效与交互 12</button>
+            <button class="filter-btn" type="button" data-rf="卡片与出图" aria-pressed="false">卡片与出图 12</button>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">搜索仓库名、描述或借鉴点</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <input type="search" id="ref-search" placeholder="搜索仓库名、描述或借鉴点…" autocomplete="off">
+          </label>
+        </div>
+        <div class="filter-bar" style="margin-top:-6px">
+          <span class="filter-count" id="ref-count" aria-live="polite">显示 <b>50</b> / 50 个参考</span>
+          <span class="filter-count">只借思路与机制；未复制任何仓库代码</span>
+        </div>
+        <div class="ref-grid" id="ref-grid" data-reveal></div>
+        <p class="filter-count" style="margin-top:16px">数据来源：GitHub REST API，核验于 2026-12-17。原始数据：<a href="data/design-refs.json">data/design-refs.json</a>（随仓库公开）。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="便当格首页">
+            <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9" height="11" rx="2.6" fill="#f5f5f7"/><rect x="13" y="2" width="9" height="6" rx="2.6" fill="#ff7659"/><rect x="2" y="15" width="9" height="7" rx="2.6" fill="#a9c77b"/><rect x="13" y="10" width="9" height="12" rx="2.6" fill="#f5f5f7" opacity=".55"/></svg>
+            <span>便当格</span><small>BENTO CARDS</small>
+          </a>
+          <p>参考库只记录公开信息与设计取舍。本站零第三方运行时依赖、零外部请求。</p>
+        </div>
+        <div class="footer-col">
+          <h2>产品</h2>
+          <ul>
+            <li><a href="app.html">卡片生成器</a></li>
+            <li><a href="index.html#templates">四种版式</a></li>
+            <li><a href="index.html#studio">快速试排</a></li>
+            <li><a href="index.html#system">设计系统</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>本页</h2>
+          <ul>
+            <li><a href="#borrow">借什么，没借什么</a></li>
+            <li><a href="#motion">动效处理细节</a></li>
+            <li><a href="#global">全球参考</a></li>
+            <li><a href="#github50">GitHub 50</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>研究与数据</h2>
+          <ul>
+            <li><a href="research.html">研究档案</a></li>
+            <li><a href="report.md">完整报告 Markdown</a></li>
+            <li><a href="data/design-refs.json">50 个参考 JSON</a></li>
+            <li><a href="data/global-refs.json">全球参考 JSON</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 便当格 · 副业方向 30。参考项目名称与商标归各自所有者；本站与所列项目无隶属或背书关系。</p>
+        <p class="mono">UPDATED 2026-12-17 · SHANGHAI</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/research.js"></script>
+  <script src="site.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>

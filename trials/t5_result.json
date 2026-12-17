@@ -1,57 +1,274 @@
 {
- "at": "2026/12/17 11:16:41（上海时间）",
+ "at": "2026/12/17 23:31:39（上海时间）",
  "base": "http://127.0.0.1:8730/",
  "checks": [
   {
-   "name": "axe（WCAG 2.1 AA）index.html 无违规",
+   "name": "axe（WCAG 2.1 AA） index.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，33 条规则通过"
+  },
+  {
+   "name": "index.html 页内锚点全部可跳转",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "index.html 新窗口外链均带 rel=noopener",
+   "pass": true,
+   "detail": "0 个缺失"
+  },
+  {
+   "name": "index.html 没有加载失败的图片",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "index.html 无脚本错误",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "index.html 对外请求为 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "首页示例墙现场渲染 5 张 1080×1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "首页示例卡都在按钮里（可点击放大）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "点击第 1 张打开 Lightbox，画布 1080×1440",
+   "pass": true,
+   "detail": "{\"open\":true,\"w\":1080,\"h\":1440,\"title\":\"一张卡讲清楚：交互稿交付 3 步\",\"pos\":\"1 / 5\"}"
+  },
+  {
+   "name": "Lightbox 下一张切换并更新「用这个版式」链接",
+   "pass": true,
+   "detail": "{\"title\":\"语音指令听错了，系统怎么兜底\",\"pos\":\"2 / 5\",\"href\":\"app.html?preset=flow\"}"
+  },
+  {
+   "name": "Lightbox 按 Esc 关闭并恢复滚动",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "模板区 4 个 tab 且首屏渲染 1 张 1080×1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "切换「对比表」更新文案、预览与开始链接",
+   "pass": true,
+   "detail": "{\"no\":\"02 / 04 · 对比表\",\"href\":\"app.html?preset=compare\",\"w\":1080,\"sel\":\"true\"}"
+  },
+  {
+   "name": "模板 tab 支持方向键切换",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "快速试排初始 5 张、无外部请求",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "快速试排切换「对比表」示例渲染 1 张",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "快速试排导出整套 ZIP 得到下载文件",
+   "pass": true,
+   "detail": "便当格-20261217-2331.zip 252649 B"
+  },
+  {
+   "name": "快速试排可点选单张并更新状态",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "快速试排改字后 0.25 秒自动重排",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "项目雷达渲染 20 个气泡、4 个统计、Top 3、3 个移植机制",
+   "pass": true,
+   "detail": "{\"bubbles\":20,\"stats\":4,\"top3\":3,\"ports\":3}"
+  },
+  {
+   "name": "气泡可通过键盘聚焦显示 tooltip",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "「在完整生成器打开」把文字带入工作台",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "axe（WCAG 2.1 AA） app.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，25 条规则通过"
+  },
+  {
+   "name": "app.html 页内锚点全部可跳转",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "app.html 新窗口外链均带 rel=noopener",
+   "pass": true,
+   "detail": "0 个缺失"
+  },
+  {
+   "name": "app.html 没有加载失败的图片",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "app.html 无脚本错误",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "app.html 对外请求为 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "生成器保留 5 个示例按钮与 4 个模板",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "生成器点击「步骤」预设渲染 1 张",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "axe（WCAG 2.1 AA） research.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，25 条规则通过"
+  },
+  {
+   "name": "research.html 页内锚点全部可跳转",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "research.html 新窗口外链均带 rel=noopener",
+   "pass": true,
+   "detail": "0 个缺失"
+  },
+  {
+   "name": "research.html 没有加载失败的图片",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "research.html 无脚本错误",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "research.html 对外请求为 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "研究档案：20 仓库 / 4 定价 / 6 天 / 20 风险 / 20+3 模型 / 6 轮 / 7 放大",
+   "pass": true,
+   "detail": "{\"projects\":20,\"prices\":4,\"days\":6,\"risks\":20,\"models\":20,\"extra\":3,\"rounds\":6,\"scale\":7,\"trials\":7}"
+  },
+  {
+   "name": "项目筛选「实测通过」显示 2 个",
+   "pass": true,
+   "detail": "{\"shown\":2,\"count\":\"显示 2 / 20 个\"}"
+  },
+  {
+   "name": "项目筛选「全部」恢复 20 个",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "风险筛选「高」显示 5 项",
+   "pass": true,
+   "detail": "{\"shown\":5,\"count\":\"显示 5 / 20 项\"}"
+  },
+  {
+   "name": "风险筛选「中」显示 9 项",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "风险筛选「低」显示 6 项",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "风险筛选「全部」恢复 20 项",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "axe（WCAG 2.1 AA） references.html 无违规",
    "pass": true,
    "detail": "0 项违规，27 条规则通过"
   },
   {
-   "name": "目录 10 个锚点都能跳到",
+   "name": "references.html 页内锚点全部可跳转",
    "pass": true,
    "detail": ""
   },
   {
-   "name": "最后一节是 #verify",
+   "name": "references.html 新窗口外链均带 rel=noopener",
    "pass": true,
-   "detail": "verify"
+   "detail": "0 个缺失"
   },
   {
-   "name": "示例墙画出 5 张 1080×1440",
-   "pass": true
-  },
-  {
-   "name": "3 张插图都标注 AI 生成且已加载",
-   "pass": true,
-   "detail": "760,520,760"
-  },
-  {
-   "name": "非懒加载图片全部加载",
+   "name": "references.html 没有加载失败的图片",
    "pass": true,
    "detail": ""
   },
   {
-   "name": "20 张仓库 SVG 全部加载",
-   "pass": true,
-   "detail": "20/20"
-  },
-  {
-   "name": "嵌入的生成器渲染出卡片",
-   "pass": true
-  },
-  {
-   "name": "axe（WCAG 2.1 AA）app.html 无违规",
-   "pass": true,
-   "detail": "0 项违规，22 条规则通过"
-  },
-  {
-   "name": "页面脚本错误为 0（1280px）",
+   "name": "references.html 无脚本错误",
    "pass": true,
    "detail": ""
   },
   {
-   "name": "对外请求为 0（1280px）",
+   "name": "references.html 对外请求为 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "参考库：50 个仓库、9 个全球参考、Top 10 条形图、5 个筛选项",
+   "pass": true,
+   "detail": "{\"refs\":50,\"globals\":9,\"top\":10,\"cats\":5}"
+  },
+  {
+   "name": "参考筛选「设计系统」显示 14 个",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "参考搜索「satori」命中 satori",
+   "pass": true,
+   "detail": "vercel/satori ↗"
+  },
+  {
+   "name": "参考搜索无结果时显示空状态",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "清空搜索恢复 50 个",
    "pass": true,
    "detail": ""
   },
@@ -61,22 +278,76 @@
    "detail": "scrollWidth 390 / 视口 390"
   },
   {
+   "name": "axe（WCAG 2.1 AA）390px index.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，33 条规则通过"
+  },
+  {
+   "name": "390px：index.html 无脚本错误、0 外部请求",
+   "pass": true,
+   "detail": " "
+  },
+  {
+   "name": "移动端菜单可打开",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "移动端菜单按 Esc 关闭",
+   "pass": true,
+   "detail": ""
+  },
+  {
    "name": "390px：app.html 页面无横向溢出",
    "pass": true,
    "detail": "scrollWidth 390 / 视口 390"
   },
   {
-   "name": "页面脚本错误为 0（390px）",
+   "name": "axe（WCAG 2.1 AA）390px app.html 无违规",
    "pass": true,
-   "detail": ""
+   "detail": "0 项违规，25 条规则通过"
   },
   {
-   "name": "对外请求为 0（390px）",
+   "name": "390px：app.html 无脚本错误、0 外部请求",
    "pass": true,
-   "detail": ""
+   "detail": " "
+  },
+  {
+   "name": "390px：research.html 页面无横向溢出",
+   "pass": true,
+   "detail": "scrollWidth 390 / 视口 390"
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）390px research.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，26 条规则通过"
+  },
+  {
+   "name": "390px：research.html 无脚本错误、0 外部请求",
+   "pass": true,
+   "detail": " "
+  },
+  {
+   "name": "390px：references.html 页面无横向溢出",
+   "pass": true,
+   "detail": "scrollWidth 390 / 视口 390"
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）390px references.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，28 条规则通过"
+  },
+  {
+   "name": "390px：references.html 无脚本错误、0 外部请求",
+   "pass": true,
+   "detail": " "
+  },
+  {
+   "name": "reduced-motion：显现内容直接可见、不位移，示例墙仍渲染 5 张",
+   "pass": true,
+   "detail": "{\"opacity\":\"1\",\"transform\":\"none\",\"tileAnim\":\"none\",\"wall\":5}"
   }
  ],
- "axeIndex": [],
- "pass": 15,
- "total": 15
+ "pass": 69,
+ "total": 69
 }

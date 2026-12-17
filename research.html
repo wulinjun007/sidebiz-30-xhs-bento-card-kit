@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>研究档案｜便当格：10 件事、20 个仓库与 7 天验证</title>
+  <meta name="description" content="便当格方向 30 的研究档案：方案、定价、7 天验证计划、20 个 GitHub 仓库逐项核验、机制移植、放大分析、20 项风险、思维模型与验证记录。">
+  <meta name="theme-color" content="#070708">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231d1a16'/%3E%3Crect x='4' y='4' width='7' height='9' rx='2' fill='%23efe6d6'/%3E%3Crect x='13' y='4' width='7' height='5' rx='2' fill='%23d9472b'/%3E%3Crect x='4' y='15' width='7' height='5' rx='2' fill='%236f8f45'/%3E%3Crect x='13' y='11' width='7' height='9' rx='2' fill='%238f8a80'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="便当格首页">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9" height="11" rx="2.6" fill="#f5f5f7"/><rect x="13" y="2" width="9" height="6" rx="2.6" fill="#ff7659"/><rect x="2" y="15" width="9" height="7" rx="2.6" fill="#a9c77b"/><rect x="13" y="10" width="9" height="12" rx="2.6" fill="#f5f5f7" opacity=".55"/></svg>
+        <span>便当格</span><small>BENTO CARDS</small>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="index.html#templates">模板</a></li>
+          <li><a href="index.html#studio">试排</a></li>
+          <li><a href="index.html#system">设计系统</a></li>
+          <li><a href="index.html#radar">项目雷达</a></li>
+          <li><a href="research.html" aria-current="page">研究档案</a></li>
+          <li><a href="references.html">50 个参考</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-light btn-sm" href="app.html">打开生成器</a>
+        <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="index.html#templates">模板 <span aria-hidden="true">→</span></a></li>
+      <li><a href="index.html#studio">试排 <span aria-hidden="true">→</span></a></li>
+      <li><a href="index.html#system">设计系统 <span aria-hidden="true">→</span></a></li>
+      <li><a href="references.html">50 个参考 <span aria-hidden="true">→</span></a></li>
+      <li><a href="app.html">便当格工作台 <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <a class="btn btn-light" href="app.html">打开生成器</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero theme-dark">
+      <div class="wrap">
+        <p class="eyebrow">研究档案 · 方向 30 · 2026-12-17</p>
+        <h1 class="h1 page-title">一套便当格背后，<br><span class="title-accent">10 件事。</span></h1>
+        <p class="page-lead">从「谁愿意掏钱」到「第 7 天怎么止损」，再到 20 个 GitHub 仓库的逐项核验。结论先行，证据分级，判断标「推断」，价格与阈值标「建议值」。</p>
+        <div class="page-stats" aria-label="研究概览">
+          <div class="page-stat"><b>20</b><span>个直接相关仓库，逐个核验评分与许可</span></div>
+          <div class="page-stat go"><b>2 / 3</b><span>Top 3 本机实测通过，1 个实测受限</span></div>
+          <div class="page-stat"><b>50</b><span>个 GitHub 设计 / 组件 / 动效参考</span></div>
+          <div class="page-stat hot"><b>0</b><span>成交样本：不写没有来源的销量</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="toc-bar">
+      <nav class="toc-inner" aria-label="本页目录">
+        <a href="#brief"><span class="mono">01</span>结论与方案</a>
+        <a href="#pricing"><span class="mono">02</span>定价</a>
+        <a href="#validate"><span class="mono">03</span>7 天验证</a>
+        <a href="#projects"><span class="mono">04</span>项目雷达</a>
+        <a href="#mechanisms"><span class="mono">05</span>机制移植</a>
+        <a href="#scale"><span class="mono">06</span>100 倍放大</a>
+        <a href="#risks"><span class="mono">07</span>风险</a>
+        <a href="#models"><span class="mono">08</span>思维模型</a>
+        <a href="#verify"><span class="mono">09</span>迭代与验证</a>
+      </nav>
+    </div>
+
+    <!-- 01 -->
+    <section class="p-section theme-white" id="brief" aria-labelledby="h-brief">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">01 / 结论先行</p>
+          <h2 class="h2" id="h-brief">值得做 7 天验证，<br>但不卖生成器本身。</h2>
+          <p class="lead">生成器免费公开，用来展示和获客；付费卖成套 Figma 版、规范、垂直示例与授权。下面先给结论，再展开方案。</p>
+        </header>
+
+        <div class="verdict-grid" id="brief-verdict" data-reveal></div>
+
+        <div class="subhead" data-reveal>
+          <h3>专家 4 问</h3>
+          <p>把「为什么是你、为什么现在、为什么付钱」问清楚</p>
+        </div>
+        <div class="qa-grid" id="brief-qa" data-reveal></div>
+
+        <div class="subhead" data-reveal>
+          <h3>谁会在什么时刻掏钱</h3>
+          <p>四类人群、更新频率、排版痛点与付费触发点</p>
+        </div>
+        <div class="aud-grid" id="brief-aud" data-reveal></div>
+
+        <div class="subhead" data-reveal>
+          <h3>做什么，不做什么</h3>
+          <p>第一版只做一套样板与上架草稿，由你本人决定是否发布</p>
+        </div>
+        <div id="brief-mvp" data-reveal></div>
+
+        <div class="subhead" data-reveal>
+          <h3>和已有方向怎么分工</h3>
+          <p>只做 3:4 静态图片卡，其余能力借力或留到以后</p>
+        </div>
+        <ul class="chip-list" id="brief-related" data-reveal></ul>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="p-section theme-light" id="pricing" aria-labelledby="h-pricing">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">02 / 定价阶梯</p>
+          <h2 class="h2" id="h-pricing">先把边界写清楚，<br>再谈卖多少钱。</h2>
+          <p class="lead">以下价格全部是建议值。已知邻近品类（手抄报线稿）中位价 4.9 元，说明图文素材整体偏低价；知识博主是否愿意为成套系统付更多，目前没有成交样本。</p>
+        </header>
+        <div class="price-grid" id="pricing-grid" data-reveal></div>
+        <div class="subhead" data-reveal>
+          <h3>授权与售后边界</h3>
+          <p>虚拟商品，发货即发 Figma 链接或文件</p>
+        </div>
+        <div class="note-grid" id="after-list" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="p-section theme-white" id="validate" aria-labelledby="h-validate">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">03 / 7 天验证</p>
+          <h2 class="h2" id="h-validate">只记录两个数：<br>收藏，和主动咨询。</h2>
+          <p class="lead">点赞和浏览不算。7 天内只做 1 套样板和上架草稿，是否发布由你本人决定；第 7 天对照下面三条线做决定。</p>
+        </header>
+        <div class="timeline7" id="timeline7" data-reveal></div>
+        <div class="band-card" data-reveal>
+          <div class="band-head">
+            <h3>第 7 天对照线</h3>
+            <p>全部为建议值；触发任意一条即按对应动作执行</p>
+          </div>
+          <div class="band" id="band"></div>
+        </div>
+
+        <div class="subhead" data-reveal>
+          <h3>⑤ 标题、展示结构与上架风险</h3>
+          <p>展示图要让人一眼看懂「这是一套能直接换字的系统」</p>
+        </div>
+        <div class="three-col-grid" id="go-offer" data-reveal></div>
+
+        <div class="subhead" data-reveal>
+          <h3>年薪四档的 AI 思维</h3>
+          <p>整节为推断，用来对照自己现在做事处在哪一档</p>
+        </div>
+        <div class="salary-grid" id="salary-grid" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="p-section theme-light" id="projects" aria-labelledby="h-projects">
+      <div class="wrap">
+        <header class="p-head-row" data-reveal>
+          <div class="p-head">
+            <p class="eyebrow">04 / 项目雷达</p>
+            <h2 class="h2" id="h-projects">20 个仓库，<br>分数、许可与机制。</h2>
+            <p class="lead">评分：业务适配 40 + 协同 30 + 运行 20 + 维护许可 10。按总分排序，点击仓库名可跳转 GitHub；状态分为「实测通过 / 实测受限 / 源码或文档可见」。</p>
+          </div>
+          <a class="btn btn-ghost-light btn-sm" href="references.html#github50">再看 50 个设计参考 →</a>
+        </header>
+        <div class="filter-bar" data-reveal>
+          <div class="filter-group" id="project-filters" role="group" aria-label="按核验状态筛选仓库">
+            <button class="filter-btn" type="button" data-pfilter="全部" aria-pressed="true">全部 20</button>
+            <button class="filter-btn" type="button" data-pfilter="实测通过" aria-pressed="false">实测通过 2</button>
+            <button class="filter-btn" type="button" data-pfilter="实测受限" aria-pressed="false">实测受限 1</button>
+            <button class="filter-btn" type="button" data-pfilter="源码或文档可见" aria-pressed="false">源码 / 文档可见 17</button>
+          </div>
+          <span class="filter-count" id="project-count" aria-live="polite">显示 <b>20</b> / 20 个</span>
+        </div>
+        <div class="proj-grid" id="project-grid" data-reveal></div>
+
+        <details class="details-box" data-reveal>
+          <summary>Top 3 本机实测：结果与复现命令</summary>
+          <div class="details-body" id="top3-detail"></div>
+        </details>
+        <details class="details-box" data-reveal>
+          <summary>排除的仓库与原因</summary>
+          <div class="details-body" id="excluded-list"></div>
+        </details>
+        <p class="filter-count" style="margin-top:14px">原始数据：<a href="samples/raw-info.json">raw-info.json</a> · <a href="samples/verified-repos.json">verified-repos.json</a> · 核验时间 2026-12-17 10:30–10:44（上海时间）</p>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="p-section theme-white" id="mechanisms" aria-labelledby="h-mech">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">05 / 从仓库到本站</p>
+          <h2 class="h2" id="h-mech">只借机制，<br>不抄代码。</h2>
+          <p class="lead">三个最值得移植的机制已经写进 card-core.js，每一条都有测试覆盖。其余仓库的许可、维护状态和适用边界都在上一节。</p>
+        </header>
+        <div class="port3" id="port3" data-reveal></div>
+
+        <div class="subhead" data-reveal>
+          <h3>三分支：正常、超时、人工退回</h3>
+          <p>字体 3 秒没就绪先用系统字体；放不下就在卡面标红退回给人</p>
+        </div>
+        <div class="branch-flow" data-reveal>
+          <div class="flow-step">
+            <b>输入文字</b>
+            <span>每张卡以 <code>#类型 标题</code> 开头，一行一条内容</span>
+          </div>
+          <div class="flow-step">
+            <b>解析 + 排版</b>
+            <span>按模板从大字号往下试，正文区固定 1080×1440</span>
+          </div>
+          <div class="branch-lanes">
+            <div class="branch-lane lane-ok">
+              <span class="lane-name">正常</span>
+              <div class="lane-body"><b>放得下、字体就绪</b><span>画 1080×1440 → 导出 PNG / ZIP（附原稿），t1 端到端覆盖</span></div>
+            </div>
+            <div class="branch-lane lane-timeout">
+              <span class="lane-name">超时</span>
+              <div class="lane-body"><b>字体 3 秒没就绪（建议值）</b><span>先用系统字体排版，页面提示「已降级」，不阻塞导出</span></div>
+            </div>
+            <div class="branch-lane lane-overflow">
+              <span class="lane-name">人工退回</span>
+              <div class="lane-body"><b>最小字号仍放不下 / 超过条目上限</b><span>卡面标红「内容超出 · 请拆成两张」，你拆卡或删字后重新生成</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 -->
+    <section class="p-section theme-light" id="scale" aria-labelledby="h-scale">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">06 / 100 倍放大分析</p>
+          <h2 class="h2" id="h-scale">如果每一样都多 100 倍，<br>先从哪里坏？</h2>
+          <p class="lead">只做分析，不在本轮改代码。高严重度的三件事：收入、仿冒、AI 生图继续压低模板单价。</p>
+        </header>
+        <div class="scale-grid" id="scale-grid" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- 07 -->
+    <section class="p-section theme-white" id="risks" aria-labelledby="h-risks">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">07 / 20 项风险，对照 HMI 主线</p>
+          <h2 class="h2" id="h-risks">最高的风险不是竞品，<br>是挤占求职主线。</h2>
+          <p class="lead">免费替代品已经能做、AI 生图压低模板价值、没有成交样本、占用 HMI 求职时间、字体商用授权，这 5 项为高。求职时间有硬上限：每天 1.5 小时（建议值）。</p>
+        </header>
+        <div class="filter-bar" data-reveal>
+          <div class="filter-group" id="risk-filters" role="group" aria-label="按等级筛选风险">
+            <button class="filter-btn" type="button" data-rfilter="全部" aria-pressed="true">全部 20</button>
+            <button class="filter-btn" type="button" data-rfilter="高" aria-pressed="false">高 5</button>
+            <button class="filter-btn" type="button" data-rfilter="中" aria-pressed="false">中 9</button>
+            <button class="filter-btn" type="button" data-rfilter="低" aria-pressed="false">低 6</button>
+          </div>
+          <span class="filter-count" id="risk-count" aria-live="polite">显示 <b>20</b> / 20 项</span>
+        </div>
+        <div class="risk-grid" id="risk-grid" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- 08 -->
+    <section class="p-section theme-light" id="models" aria-labelledby="h-models">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">08 / 思维模型</p>
+          <h2 class="h2" id="h-models">20 个模型，<br>只写它在这个方向上的用法。</h2>
+          <p class="lead">不是名词解释。每个模型都落到便当格的具体决策：定价、止损、护城河、能力圈与求职主线。</p>
+        </header>
+        <ol class="model-grid" id="model-grid" data-reveal></ol>
+        <div class="subhead" data-reveal>
+          <h3>补充模型</h3>
+          <p>来自实现过程的三条设计原则</p>
+        </div>
+        <ol class="model-grid" id="model-extra" data-reveal></ol>
+      </div>
+    </section>
+
+    <!-- 09 -->
+    <section class="p-section theme-white" id="verify" aria-labelledby="h-verify">
+      <div class="wrap">
+        <header class="p-head" data-reveal>
+          <p class="eyebrow">09 / 迭代与验证</p>
+          <h2 class="h2" id="h-verify">每次只改一个<br>看得见的问题。</h2>
+          <p class="lead">6 轮去 AI 味：前 5 轮修生成器细节，第 6 轮重构整站。每轮写清问题、怎么发现、怎么改、怎么验证；测试结果全部公开，包括没测到的部分。</p>
+        </header>
+        <div class="rounds" id="rounds" data-reveal></div>
+        <div class="subhead" data-reveal>
+          <h3>测试记录</h3>
+          <p>本地与线上 GitHub Pages 都会重跑</p>
+        </div>
+        <div class="trials-grid" id="trials" data-reveal></div>
+        <p class="evidence-gap" id="verify-gap" data-reveal></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="便当格首页">
+            <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9" height="11" rx="2.6" fill="#f5f5f7"/><rect x="13" y="2" width="9" height="6" rx="2.6" fill="#ff7659"/><rect x="2" y="15" width="9" height="7" rx="2.6" fill="#a9c77b"/><rect x="13" y="10" width="9" height="12" rx="2.6" fill="#f5f5f7" opacity=".55"/></svg>
+            <span>便当格</span><small>BENTO CARDS</small>
+          </a>
+          <p>研究档案把长表格改成图、数字与卡片，方便快速查阅。原始报告仍保留在 report.md。</p>
+        </div>
+        <div class="footer-col">
+          <h2>产品</h2>
+          <ul>
+            <li><a href="app.html">卡片生成器</a></li>
+            <li><a href="index.html#templates">四种版式</a></li>
+            <li><a href="index.html#studio">快速试排</a></li>
+            <li><a href="index.html#system">设计系统</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>本页</h2>
+          <ul>
+            <li><a href="#brief">结论与方案</a></li>
+            <li><a href="#projects">项目雷达</a></li>
+            <li><a href="#risks">20 项风险</a></li>
+            <li><a href="#verify">验证记录</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>参考与数据</h2>
+          <ul>
+            <li><a href="references.html">50 个 GitHub 参考</a></li>
+            <li><a href="report.md">完整报告 Markdown</a></li>
+            <li><a href="samples/verified-repos.json">仓库核验 JSON</a></li>
+            <li><a href="iterations/ROUND_LOG.md">迭代记录</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 便当格 · 副业方向 30。示例文字自写；价格与阈值为建议值，判断标「推断」；非小红书官方，不抓取、不自动发布任何平台内容。</p>
+        <p class="mono">UPDATED 2026-12-17 · SHANGHAI</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/research.js"></script>
+  <script src="site.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>
