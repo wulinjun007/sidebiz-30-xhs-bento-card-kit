@@ -1,0 +1,53 @@
+{
+ "at": "2026/12/17 10:41:25（上海时间）",
+ "repos": {
+  "geekfoxcharlie/XHS-TextCard": {
+   "steps": [
+    "editor.html 加载",
+    "预览 canvas 数：2"
+   ],
+   "previewCanvas": 2,
+   "download": "xhs-cards-1797475289224.zip",
+   "bytes": 3674230,
+   "zipImages": [
+    [
+     "card-1.png",
+     [
+      1242,
+      1656
+     ]
+    ],
+    [
+     "card-2.png",
+     [
+      1242,
+      1656
+     ]
+    ]
+   ],
+   "status": "实测通过",
+   "pageErrors": [
+    "Uncaught ReferenceError: require is not defined"
+   ]
+  },
+  "bubkoo/html-to-image": {
+   "steps": [],
+   "ms": 93,
+   "imageSize": [
+    1080,
+    1440
+   ],
+   "bytes": 163461,
+   "status": "实测通过",
+   "pageErrors": []
+  },
+  "fxyadela/write-then-publish": {
+   "steps": [
+    "index.html 加载"
+   ],
+   "status": "实测受限",
+   "error": "TimeoutError: page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('#contentInput') to be visible\n    6 × locator resolved to hidden <textarea readonly id=\"contentInput\" spellcheck=\"false\" aria-readonly=\"true\" class=\"editor-textarea\"></textarea>\n    27 × locator resolved",
+   "pageErrors": []
+  }
+ }
+}

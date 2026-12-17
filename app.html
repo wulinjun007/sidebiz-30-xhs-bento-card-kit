@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>便当格干货卡生成器｜流程图 · 对比表 · 清单 · 步骤</title><meta name="description" content="输入文字，自动排成 1080×1440 的干货卡片，导出 PNG 或整套 ZIP。全部在浏览器本地完成。"><link rel="stylesheet" href="app.css"></head>
+<body><main class="app" id="app">
+<section class="panel" aria-labelledby="t-in">
+<h1 id="t-in">便当格干货卡生成器</h1>
+<p class="hint">每张卡第一行写 <code>#类型 标题</code>，下面一行一条内容；卡与卡之间用 <code>---</code> 隔开。图片在你的浏览器里生成，不上传。</p>
+<div class="presets" role="group" aria-label="载入示例"><button type="button" data-p="flow">流程图</button><button type="button" data-p="compare">对比表</button><button type="button" data-p="check">清单</button><button type="button" data-p="steps">步骤</button><button type="button" data-p="deck" class="on">整套 5 张</button></div>
+<label for="src">卡片文字</label>
+<textarea id="src" rows="12" spellcheck="false"></textarea>
+<ul id="errs" class="errs" aria-label="格式问题"></ul>
+<div class="acts"><button type="button" id="zip" class="main">批量导出 ZIP</button><button type="button" id="one">导出选中的一张</button><button type="button" id="each">逐张下载 PNG</button></div>
+<p class="hint">ZIP 里附一份 <code>00-原稿.txt</code>，以后改字时用下面的按钮导回来接着改。</p>
+<label for="imp">导入原稿（.txt）</label><input id="imp" type="file" accept=".txt,text/plain">
+<p id="msg" class="msg" role="status" aria-live="polite"></p>
+
+<details><summary>四种模板怎么写</summary><ul class="syntax">
+<li><b>#流程图</b>：一行一个节点，最多 7 个（建议值）；行首加 <code>!</code> 标红为关键节点，最后一个节点自动标绿。</li>
+<li><b>#对比表</b>：用 <code>|</code> 分列，2 或 3 列；第一行是表头。</li>
+<li><b>#清单</b>：行首写 <code>[x]</code> 表示已完成，<code>[ ]</code> 表示待办。</li>
+<li><b>#步骤</b>：<code>步骤名：说明</code>，冒号后面是小字说明。</li></ul></details>
+<div class="row"><div><label for="sign">署名</label><input id="sign" value="@HMI 设计笔记" maxlength="24"></div><div><label for="series">系列名</label><input id="series" value="座舱交互干货" maxlength="12"></div></div>
+<label for="foot">页脚</label><input id="foot" value="收藏备用 · 转给需要的人" maxlength="24">
+
+</section>
+<section class="preview" aria-labelledby="t-pv"><h2 id="t-pv">预览 <span id="count"></span></h2><p class="hint">点一张卡选中它；每张都是 1080×1440（3:4）。</p><div id="grid" class="grid"></div></section>
+</main>
+<script src="lib/card-core.js"></script><script src="data/samples.js"></script><script src="app.js"></script></body></html>

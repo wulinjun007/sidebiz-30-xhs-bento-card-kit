@@ -1,0 +1,235 @@
+{
+ "queried": "2026-12-17 10:30 – 10:44",
+ "tz": "Asia/Shanghai",
+ "via": "cursor-github connector getRepository/listCommits/getFileContents（flock 串行，间隔≥1s）；NOASSERTION 许可另读 LICENSE 原文",
+ "weights": {
+  "业务适配": 40,
+  "本地远程协同": 30,
+  "运行追踪恢复": 20,
+  "维护许可": 10
+ },
+ "included": [
+  {
+   "rank": 1,
+   "full": "geekfoxcharlie/XHS-TextCard",
+   "stars": 113,
+   "lic": "MIT",
+   "sha": "d7185e4",
+   "date": "2026-08-11 17:24",
+   "score": 85,
+   "status": "实测通过"
+  },
+  {
+   "rank": 2,
+   "full": "bubkoo/html-to-image",
+   "stars": 7281,
+   "lic": "MIT",
+   "sha": "9f89ade",
+   "date": "2026-12-16 11:44",
+   "score": 80,
+   "status": "实测通过"
+  },
+  {
+   "rank": 3,
+   "full": "fxyadela/write-then-publish",
+   "stars": 663,
+   "lic": "个人非商业许可（自定义）",
+   "sha": "647e655",
+   "date": "2026-12-16 18:57",
+   "score": 79,
+   "status": "实测受限"
+  },
+  {
+   "rank": 4,
+   "full": "pangxiaobin/MarkCardStudio",
+   "stars": 324,
+   "lic": "GPL-3.0",
+   "sha": "23522d5",
+   "date": "2026-08-30 13:30",
+   "score": 77,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 5,
+   "full": "gcui-art/markdown-to-image",
+   "stars": 2000,
+   "lic": "Apache-2.0",
+   "sha": "41e4f22",
+   "date": "2025-03-05 10:49",
+   "score": 73,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 6,
+   "full": "vercel/satori",
+   "stars": 14299,
+   "lic": "MPL-2.0",
+   "sha": "a04f312",
+   "date": "2026-12-16 22:14",
+   "score": 71,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 7,
+   "full": "joeseesun/qiaomu-info-card-designer",
+   "stars": 279,
+   "lic": "MIT",
+   "sha": "0392968",
+   "date": "2026-10-13 14:29",
+   "score": 70,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 8,
+   "full": "mermaid-js/mermaid",
+   "stars": 91543,
+   "lic": "MIT",
+   "sha": "4379a86",
+   "date": "2026-12-17 06:11",
+   "score": 68,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 9,
+   "full": "excalidraw/excalidraw",
+   "stars": 137556,
+   "lic": "MIT",
+   "sha": "0d01218",
+   "date": "2026-12-15 19:00",
+   "score": 66,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 10,
+   "full": "fabricjs/fabric.js",
+   "stars": 31586,
+   "lic": "MIT",
+   "sha": "4506b9b",
+   "date": "2026-12-17 03:35",
+   "score": 66,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 11,
+   "full": "dososo/blcaptain-style-skill",
+   "stars": 194,
+   "lic": "自定义双许可",
+   "sha": "5022ba3",
+   "date": "2026-07-08 18:05",
+   "score": 65,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 12,
+   "full": "Stuk/jszip",
+   "stars": 10408,
+   "lic": "MIT 或 GPL-3.0",
+   "sha": "609d95f",
+   "date": "2026-09-10 01:13",
+   "score": 65,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 13,
+   "full": "konvajs/konva",
+   "stars": 15301,
+   "lic": "MIT",
+   "sha": "b836e3c",
+   "date": "2026-12-10 00:57",
+   "score": 64,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 14,
+   "full": "microsoft/playwright",
+   "stars": 102689,
+   "lic": "Apache-2.0",
+   "sha": "d4b2d94",
+   "date": "2026-12-17 09:43",
+   "score": 62,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 15,
+   "full": "Rpeng666/Ant-Card",
+   "stars": 79,
+   "lic": "自定义用户协议",
+   "sha": "9c4dc8d",
+   "date": "2025-12-16 14:02",
+   "score": 61,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 16,
+   "full": "antvis/X6",
+   "stars": 6790,
+   "lic": "MIT",
+   "sha": "bc5d2de",
+   "date": "2026-12-10 10:39",
+   "score": 60,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 17,
+   "full": "niklasvh/html2canvas",
+   "stars": 31917,
+   "lic": "MIT",
+   "sha": "6020386",
+   "date": "2022-01-23 00:27",
+   "score": 60,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 18,
+   "full": "markmap/markmap",
+   "stars": 13378,
+   "lic": "MIT",
+   "sha": "f5c2f16",
+   "date": "2026-12-01 18:57",
+   "score": 58,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 19,
+   "full": "thx/resvg-js",
+   "stars": 2022,
+   "lic": "MPL-2.0",
+   "sha": "9de8ddd",
+   "date": "2026-03-26 23:07",
+   "score": 57,
+   "status": "源码或文档可见"
+  },
+  {
+   "rank": 20,
+   "full": "tsayen/dom-to-image",
+   "stars": 10756,
+   "lic": "MIT",
+   "sha": "fae625b",
+   "date": "2017-06-10 21:24",
+   "score": 51,
+   "status": "源码或文档可见"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "polotno-project/polotno-studio",
+   "reason": "connector 返回无访问权限，公开 API 当时已限流，最新 commit 和许可证都没核验到，按规则不计入"
+  },
+  {
+   "name": "CzzzzzzJ/mdldm-maitian",
+   "reason": "多平台自动发布中控，和「不替你发布」的底线冲突"
+  },
+  {
+   "name": "flyanx/xiaohongshu-card",
+   "reason": "把公众号文章转成卡片组，容易变成搬运原文；star 2，维护样本少"
+  },
+  {
+   "name": "andycr0w/tool_xiaohongshu-card-generator、henrywen98/xiaohongshu-card-generator、manwithshit/xiaohongshu-card-generator",
+   "reason": "star 0–3，维护和使用样本太少"
+  },
+  {
+   "name": "datawhalechina/self-dify、hanfangyuan4396/jina_sum",
+   "reason": "搜索「小红书 卡片」时出现，但和卡片模板无关"
+  }
+ ]
+}

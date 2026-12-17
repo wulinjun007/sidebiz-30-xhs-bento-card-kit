@@ -1,0 +1,82 @@
+{
+ "at": "2026/12/17 11:16:41（上海时间）",
+ "base": "http://127.0.0.1:8730/",
+ "checks": [
+  {
+   "name": "axe（WCAG 2.1 AA）index.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，27 条规则通过"
+  },
+  {
+   "name": "目录 10 个锚点都能跳到",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "最后一节是 #verify",
+   "pass": true,
+   "detail": "verify"
+  },
+  {
+   "name": "示例墙画出 5 张 1080×1440",
+   "pass": true
+  },
+  {
+   "name": "3 张插图都标注 AI 生成且已加载",
+   "pass": true,
+   "detail": "760,520,760"
+  },
+  {
+   "name": "非懒加载图片全部加载",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "20 张仓库 SVG 全部加载",
+   "pass": true,
+   "detail": "20/20"
+  },
+  {
+   "name": "嵌入的生成器渲染出卡片",
+   "pass": true
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）app.html 无违规",
+   "pass": true,
+   "detail": "0 项违规，22 条规则通过"
+  },
+  {
+   "name": "页面脚本错误为 0（1280px）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "对外请求为 0（1280px）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "390px：index.html 页面无横向溢出",
+   "pass": true,
+   "detail": "scrollWidth 390 / 视口 390"
+  },
+  {
+   "name": "390px：app.html 页面无横向溢出",
+   "pass": true,
+   "detail": "scrollWidth 390 / 视口 390"
+  },
+  {
+   "name": "页面脚本错误为 0（390px）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "对外请求为 0（390px）",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "axeIndex": [],
+ "pass": 15,
+ "total": 15
+}

@@ -1,0 +1,21 @@
+{
+  "name": "trials",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "axe-core": "^4.14.1",
+    "html-to-image": "^1.11.13",
+    "jszip": "^3.10.2",
+    "playwright-core": "^1.66.0",
+    "satori": "^0.66.1"
+  }
+}
